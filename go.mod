@@ -1,6 +1,6 @@
 module github.com/ftl/tetra-mess
 
-go 1.25.4
+go 1.27
 
 //replace github.com/ftl/tetra-cli => ../tetra-cli
 
@@ -10,8 +10,8 @@ require (
 	github.com/charmbracelet/bubbles v0.21.0
 	github.com/charmbracelet/bubbletea v1.3.5
 	github.com/charmbracelet/lipgloss v1.1.0
-	github.com/ftl/tetra-cli v1.1.0
-	github.com/ftl/tetra-pei v1.4.3
+	github.com/ftl/tetra-cli v1.2.2
+	github.com/ftl/tetra-pei v1.4.5
 	github.com/golang/geo v0.0.0-20180826223333-635502111454
 	github.com/spf13/cobra v1.9.1
 	github.com/tkrajina/gpxgo v1.4.0

@@ -28,10 +28,10 @@ github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/erikgeiser/coninput v0.0.0-20211004153227-1c3628e74d0f h1:Y/CXytFA4m6baUTXGLOoWe4PQhGxaX0KpnayAqC48p4=
 github.com/erikgeiser/coninput v0.0.0-20211004153227-1c3628e74d0f/go.mod h1:vw97MGsxSvLiUE2X8qFplwetxpGLQrlU1Q9AUEIzCaM=
-github.com/ftl/tetra-cli v1.1.0 h1:Y0vfQVV4eirw6Oqa65ZDl0esliO+nbvvJ7lPFbbmOUc=
-github.com/ftl/tetra-cli v1.1.0/go.mod h1:0jERWM1SduLuOdZXp4kfK7ighYckeD87+pjClahsiFQ=
-github.com/ftl/tetra-pei v1.4.3 h1:uOBu0Cx3emb/45uvRiVkxN8Cf/hULHYu0i9R5PkE13Y=
-github.com/ftl/tetra-pei v1.4.3/go.mod h1:blOLH8uF6NC9fKyGed2o2SbNX4wrj761JVjr8qnF6Og=
+github.com/ftl/tetra-cli v1.2.2 h1:R2CJvbAwgvWcS7NfYUEAg0MJHpzVicvTg0iCFj12x+0=
+github.com/ftl/tetra-cli v1.2.2/go.mod h1:E/VhJ4CQBbUvivrzTe3qTKOYoueyMdu/mUGMtXKL0mM=
+github.com/ftl/tetra-pei v1.4.5 h1:pG51lFVm/DuoCntXUnrU8WM16KlH1lI3yGVu4pKxgzY=
+github.com/ftl/tetra-pei v1.4.5/go.mod h1:U+MtiEZzDvtZPcpMiVv3iHiqrHsrUlKaYKhRI59tt+8=
 github.com/golang/geo v0.0.0-20180826223333-635502111454 h1:UiKw4ZsXdOM6qRj2nP54DJY6Mp3Vd+aSu1OhPvPR+94=
 github.com/golang/geo v0.0.0-20180826223333-635502111454/go.mod h1:vgWZ7cu0fq0KY3PpEHsocXOWJpRtkcbKemU4IUw0M60=
 github.com/hedhyw/Go-Serial-Detector v1.0.0-rc1 h1:711NlOyZRHTfPCkK+ohh86eUPDL12Hi3MmGxtRkdKio=
